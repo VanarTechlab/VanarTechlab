@@ -30,7 +30,7 @@ I specialize in **hardware diagnostics, cross-platform compatibility testing, an
 ### 🇪🇸 Resumen en Español
 Especialista en **diagnóstico de hardware, pruebas de compatibilidad de videojuegos (Game QA) y monitoreo de rendimiento**. Me dedico a validar, adaptar y depurar proyectos de código abierto en arquitecturas con recursos limitados (Nintendo DSi, 3DS, N64) y Windows, combinando pruebas en hardware real, emuladores de alta precisión (**melonDS**, **Azahar**, **Ares**), entornos Linux (**WSL**) y análisis de registros (*logs*) asistido con **Claude IA**.
 
-📫 **Contact / Contacto:** [vanartechlab.pages.dev](https://vanartechlab.pages.dev) · `vanargan1@gmail.com`
+📫 **Contact / Contacto:** [vanartechlab.pages.dev](https://vanartechlab.pages.dev) · 
 
 
 <!--
